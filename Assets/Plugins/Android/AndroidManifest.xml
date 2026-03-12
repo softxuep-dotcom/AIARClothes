@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="true" />
+    <application android:appCategory="game" android:enableOnBackInvokedCallback="true" android:extractNativeLibs="true">
+        <meta-data android:name="unity.splash-mode" android:value="0" />
+        <meta-data android:name="unity.splash-enable" android:value="True" />
+        <meta-data android:name="unity.launch-fullscreen" android:value="True" />
+        <meta-data android:name="unity.render-outside-safearea" android:value="True" />
+        <meta-data android:name="notch.config" android:value="portrait|landscape" />
+        <meta-data android:name="unity.auto-report-fully-drawn" android:value="true" />
+        <meta-data android:name="unity.strip-engine-code" android:value="true" />
+        <meta-data android:name="unity.auto-set-game-state" android:value="true" />
+        <activity android:name="com.unity3d.player.UnityPlayerActivity"
+                  android:theme="@style/UnityThemeSelector"
+                  android:exported="true"
+                  android:enabled="true"
+                  tools:replace="android:enabled">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="unityplayer.UnityActivity" android:value="true" />
+        </activity>
+    </application>
+</manifest>
